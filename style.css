@@ -1,0 +1,4 @@
+/* tiny: only the radial background; everything else handled by Tailwind classes */
+body {
+  background: radial-gradient(circle, #32A6EE 0%, #45A9E8 50%, #1079E2 100%);
+}
